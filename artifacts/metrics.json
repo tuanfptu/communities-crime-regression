@@ -1,0 +1,14 @@
+{
+  "dataset_rows": 1994,
+  "training_rows": 1596,
+  "test_rows": 398,
+  "features": 122,
+  "missing_values": 39202,
+  "split": "official fold 1-8 train, 9-10 test",
+  "metrics": {
+    "mae": 0.09322687014643279,
+    "rmse": 0.13346149115158834,
+    "r2": 0.628972348202392
+  },
+  "note": "Coefficients describe association, not causation."
+}
